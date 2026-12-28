@@ -1,0 +1,76 @@
+{
+    "launcher":  {
+                     "version":  "0.0.0",
+                     "url":  ""
+                 },
+    "entries":  [
+                    {
+                        "id":  "dungeon-runners",
+                        "name":  "Dungeon Runners",
+                        "kind":  "game",
+                        "description":  "Lead a party of heroes down through an isometric 3D dungeon.",
+                        "url":  "https://github.com/pagliaria/releases/releases/download/dungeon-runners-v0.1.3/dungeon-runners-0.1.3.zip",
+                        "version":  "0.1.3",
+                        "sha256":  "987d46e999f154c9497e3573cea5df77da704aa8820d8e88eac991e8e45983fe",
+                        "size":  338679428,
+                        "exe":  "DungeonRunners.exe",
+                        "notes":  "Clearer enemy attacks and hero moves, proper throw levers, a new floor map screen with a party bar, and new health and XP bars.",
+                        "art":  "https://raw.githubusercontent.com/pagliaria/releases/main/art/dungeon-runners.jpg"
+                    },
+                    {
+                        "id":  "dead-angle",
+                        "name":  "Dead Angle",
+                        "kind":  "game",
+                        "description":  "A tactical sniper duel: stay covered, peek, aim or relocate.",
+                        "url":  "https://github.com/pagliaria/releases/releases/download/0.3.0-build4/DeadAngle-0.3.0-build4.exe",
+                        "version":  "0.3.0-build4",
+                        "sha256":  "4d6e036f05d894c9e0247f639fed999a517a0abf4d448636cdc2d4bc5a55e583",
+                        "size":  673999776,
+                        "exe":  "DeadAngle.exe",
+                        "notes":  "",
+                        "art":  "https://raw.githubusercontent.com/pagliaria/releases/main/art/dead-angle.jpg"
+                    },
+                    {
+                        "id":  "the-wall",
+                        "name":  "The Wall",
+                        "kind":  "game",
+                        "description":  "Build up your town, train an army and survive the waves.",
+                        "url":  "",
+                        "version":  "",
+                        "sha256":  "",
+                        "size":  0,
+                        "exe":  "",
+                        "notes":  "",
+                        "art":  "https://raw.githubusercontent.com/pagliaria/releases/main/art/the-wall.jpg"
+                    },
+                    {
+                        "id":  "wicked-whiskers",
+                        "name":  "Wicked Whiskers: Lantern Wars",
+                        "kind":  "game",
+                        "description":  "A Halloween co-op game about carving pumpkins before the orders expire.",
+                        "url":  "",
+                        "version":  "",
+                        "sha256":  "",
+                        "size":  0,
+                        "exe":  "",
+                        "notes":  "",
+                        "art":  "https://raw.githubusercontent.com/pagliaria/releases/main/art/wicked-whiskers.jpg"
+                    },
+                    {
+                        "id":  "plated",
+                        "name":  "Plated",
+                        "kind":  "web",
+                        "description":  "Your recipes, one card at a time.",
+                        "url":  "https://plated-opal.vercel.app/",
+                        "art":  "https://raw.githubusercontent.com/pagliaria/releases/main/art/plated.jpg"
+                    },
+                    {
+                        "id":  "europarty",
+                        "name":  "EuroParty",
+                        "kind":  "web",
+                        "description":  "The Eurovision party hub.",
+                        "url":  "https://andrewtylereuroparty.netlify.app/",
+                        "art":  "https://raw.githubusercontent.com/pagliaria/releases/main/art/europarty.jpg"
+                    }
+                ]
+}
