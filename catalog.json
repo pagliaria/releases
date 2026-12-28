@@ -35,12 +35,12 @@
                         "name":  "The Wall",
                         "kind":  "game",
                         "description":  "Build up your town, train an army and survive the waves.",
-                        "url":  "",
-                        "version":  "",
-                        "sha256":  "",
-                        "size":  0,
-                        "exe":  "",
-                        "notes":  "",
+                        "url":  "https://github.com/pagliaria/releases/releases/download/the-wall-v2026.12.24/the-wall-2026.12.24.zip",
+                        "version":  "2026.12.24",
+                        "sha256":  "86ef49ef3d433e894a1a1d6e009336d7c3e4f77a94a0d841696cf72fd001723e",
+                        "size":  73055592,
+                        "exe":  "TheWall.exe",
+                        "notes":  "Second balance pass and bug fixes.",
                         "art":  "https://raw.githubusercontent.com/pagliaria/releases/main/art/the-wall.jpg"
                     },
                     {
