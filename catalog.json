@@ -11,12 +11,12 @@
                         "name":  "Dungeon Runners",
                         "kind":  "game",
                         "description":  "Lead a party of heroes down through an isometric 3D dungeon.",
-                        "url":  "https://github.com/pagliaria/releases/releases/download/dungeon-runners-v0.1.8/dungeon-runners-0.1.8.zip",
-                        "version":  "0.1.8",
-                        "sha256":  "56b0289ba706d3f23fea805e05395f5eb9be64d94a59e2b36fd1613c18fbbc63",
-                        "size":  346077087,
+                        "url":  "https://github.com/pagliaria/releases/releases/download/dungeon-runners-v0.1.9/dungeon-runners-0.1.9.zip",
+                        "version":  "0.1.9",
+                        "sha256":  "a2ce6a5f77b9ef23ac37adc8737d02498979aca55b3bea392e4948d181204877",
+                        "size":  346081884,
                         "exe":  "DungeonRunners.exe",
-                        "notes":  "Volley and Soul Harvest now follow enemies and no longer come down where one has already died, and sticky bombs and soul bombs go off where their enemy fell.",
+                        "notes":  "The lines shown while you drag a hero are now moving chevrons, with a target mark on each enemy and a cross where a shot is blocked.",
                         "art":  "https://raw.githubusercontent.com/pagliaria/releases/main/art/dungeon-runners-splash.jpg"
                     },
                     {
