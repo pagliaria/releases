@@ -1,9 +1,9 @@
 {
     "launcher":  {
-                     "version":  "1.4.0",
-                     "url":  "https://github.com/pagliaria/releases/releases/download/launcher-v1.4.0/ShadowsRealm.exe",
-                     "sha256":  "33ccb63cea2722007b02222e2aea9d1acca7594513c2a70e328d67546fb0761c",
-                     "size":  63330684
+                     "version":  "1.5.0",
+                     "url":  "https://github.com/pagliaria/releases/releases/download/launcher-v1.5.0/ShadowsRealm.exe",
+                     "sha256":  "e685655e3f0b529c83ca5a49d9d19628f3f069db9e406dee0c245de9d530bb9c",
+                     "size":  63331708
                  },
     "entries":  [
                     {
