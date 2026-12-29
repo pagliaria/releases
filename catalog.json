@@ -11,12 +11,12 @@
                         "name":  "Dungeon Runners",
                         "kind":  "game",
                         "description":  "Lead a party of heroes down through an isometric 3D dungeon.",
-                        "url":  "https://github.com/pagliaria/releases/releases/download/dungeon-runners-v0.1.3/dungeon-runners-0.1.3.zip",
-                        "version":  "0.1.3",
-                        "sha256":  "987d46e999f154c9497e3573cea5df77da704aa8820d8e88eac991e8e45983fe",
-                        "size":  338679428,
+                        "url":  "https://github.com/pagliaria/releases/releases/download/dungeon-runners-v0.1.4/dungeon-runners-0.1.4.zip",
+                        "version":  "0.1.4",
+                        "sha256":  "1d0e149748cc260f4ea57d94f50f14b246319779a45411b878e8040c22ddbb2a",
+                        "size":  340507596,
                         "exe":  "DungeonRunners.exe",
-                        "notes":  "Clearer enemy attacks and hero moves, proper throw levers, a new floor map screen with a party bar, and new health and XP bars.",
+                        "notes":  "Starts fullscreen, a new smoked-glass look for menus, rebuilt arena scenery, better boss and Mimic loot, boss entrances with shockwaves, and a floor map that follows the party.",
                         "art":  "https://raw.githubusercontent.com/pagliaria/releases/main/art/dungeon-runners.jpg"
                     },
                     {
