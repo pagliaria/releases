@@ -11,12 +11,12 @@
                         "name":  "Dungeon Runners",
                         "kind":  "game",
                         "description":  "Lead a party of heroes down through an isometric 3D dungeon.",
-                        "url":  "https://github.com/pagliaria/releases/releases/download/dungeon-runners-v0.1.5/dungeon-runners-0.1.5.zip",
-                        "version":  "0.1.5",
-                        "sha256":  "7595811d5747322441b657a3fcfdca38177960082713494dd54969838e0548a0",
-                        "size":  340661352,
+                        "url":  "https://github.com/pagliaria/releases/releases/download/dungeon-runners-v0.1.6/dungeon-runners-0.1.6.zip",
+                        "version":  "0.1.6",
+                        "sha256":  "c9117a66dcb89bb04f97362edc3b89488961df9902577b0fe476fa5422c73345",
+                        "size":  344919981,
                         "exe":  "DungeonRunners.exe",
-                        "notes":  "Enemies now come in new formations (shield wall, spearhead, scattered knots, pincer, ambush) and the same group no longer comes twice in a row. New glass menus and raised buttons, real materials on map icons and rooms, clearer enemy moves, hero health under the special buttons, and levers you can pull one at a time.",
+                        "notes":  "New splash art while the game loads, and the game now opens fullscreen straight away. If you play in a window, it still switches to a window.",
                         "art":  "https://raw.githubusercontent.com/pagliaria/releases/main/art/dungeon-runners-splash.jpg"
                     },
                     {
