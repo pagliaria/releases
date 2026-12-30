@@ -11,12 +11,12 @@
                         "name":  "Dungeon Runners",
                         "kind":  "game",
                         "description":  "Lead a party of heroes down through an isometric 3D dungeon.",
-                        "url":  "https://github.com/pagliaria/releases/releases/download/dungeon-runners-v0.1.10/dungeon-runners-0.1.10.zip",
-                        "version":  "0.1.10",
-                        "sha256":  "1e51c6b3f1e085ae3675c5169c1bc5aecb45434e183ae990b0d61148c453af24",
-                        "size":  346082816,
+                        "url":  "https://github.com/pagliaria/releases/releases/download/dungeon-runners-v0.1.11/dungeon-runners-0.1.11.zip",
+                        "version":  "0.1.11",
+                        "sha256":  "a82dff67fcf08986437e41fe42d851e88b1939623aaa3b00bf101a011e753ed2",
+                        "size":  346097641,
                         "exe":  "DungeonRunners.exe",
-                        "notes":  "Dragging a melee hero now shows boot prints along the way they will walk. Shooters keep the chevrons.",
+                        "notes":  "Travel straight past a shop you have already visited. Gear bonuses now show in the talent tree. Hovering a bag item shows an up or down arrow on each hero\u0027s tab. A marching outline shows where you can place a held hero. The map stays sharp when you zoom in. Starting a new run over a saved one now asks first.",
                         "art":  "https://raw.githubusercontent.com/pagliaria/releases/main/art/dungeon-runners-splash.jpg"
                     },
                     {
