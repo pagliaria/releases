@@ -1,87 +1,88 @@
 {
-    "launcher":  {
-                     "version":  "1.7.0",
-                     "url":  "https://github.com/pagliaria/releases/releases/download/launcher-v1.7.0/ShadowsRealm.exe",
-                     "sha256":  "9445381edaa4842e6683dda06aa4bdbfd703fd6730803a267c86a1b84c794708",
-                     "size":  63335292
-                 },
-    "entries":  [
-                    {
-                        "id":  "dungeon-runners",
-                        "name":  "Dungeon Runners",
-                        "kind":  "game",
-                        "description":  "Lead a party of heroes down through an isometric 3D dungeon.",
-                        "url":  "https://github.com/pagliaria/releases/releases/download/dungeon-runners-v0.1.10/dungeon-runners-0.1.10.zip",
-                        "version":  "0.1.10",
-                        "sha256":  "1e51c6b3f1e085ae3675c5169c1bc5aecb45434e183ae990b0d61148c453af24",
-                        "size":  346082816,
-                        "exe":  "DungeonRunners.exe",
-                        "notes":  "Dragging a melee hero now shows boot prints along the way they will walk. Shooters keep the chevrons.",
-                        "art":  "https://raw.githubusercontent.com/pagliaria/releases/main/art/dungeon-runners-splash.jpg"
-                    },
-                    {
-                        "id":  "dead-angle",
-                        "name":  "Dead Angle",
-                        "kind":  "game",
-                        "description":  "A tactical sniper duel: stay covered, peek, aim or relocate.",
-                        "url":  "https://github.com/pagliaria/releases/releases/download/0.3.0-build4/DeadAngle-0.3.0-build4.exe",
-                        "version":  "0.3.0-build4",
-                        "sha256":  "4d6e036f05d894c9e0247f639fed999a517a0abf4d448636cdc2d4bc5a55e583",
-                        "size":  673999776,
-                        "exe":  "DeadAngle.exe",
-                        "notes":  "",
-                        "art":  "https://raw.githubusercontent.com/pagliaria/releases/main/art/dead-angle.jpg"
-                    },
-                    {
-                        "id":  "the-wall",
-                        "name":  "The Wall",
-                        "kind":  "game",
-                        "description":  "Build up your town, train an army and survive the waves.",
-                        "url":  "https://github.com/pagliaria/releases/releases/download/the-wall-v2026.12.24/the-wall-2026.12.24.zip",
-                        "version":  "2026.12.24",
-                        "sha256":  "86ef49ef3d433e894a1a1d6e009336d7c3e4f77a94a0d841696cf72fd001723e",
-                        "size":  73055592,
-                        "exe":  "TheWall.exe",
-                        "notes":  "Second balance pass and bug fixes.",
-                        "art":  "https://raw.githubusercontent.com/pagliaria/releases/main/art/the-wall.jpg"
-                    },
-                    {
-                        "id":  "wicked-whiskers",
-                        "name":  "Wicked Whiskers: Lantern Wars",
-                        "kind":  "game",
-                        "description":  "A Halloween co-op game about carving pumpkins before the orders expire.",
-                        "url":  "https://github.com/pagliaria/releases/releases/download/wicked-whiskers-v2026.05.01/wicked-whiskers-2026.05.01.zip",
-                        "version":  "2026.05.01",
-                        "sha256":  "51225c78a8ac050069064268b79d50e9dcc616ed2f6a8462dc689c234983fa62",
-                        "size":  61747575,
-                        "exe":  "WickedWhiskersLanternWars.exe",
-                        "notes":  "First release.",
-                        "art":  "https://raw.githubusercontent.com/pagliaria/releases/main/art/wicked-whiskers-2.jpg"
-                    },
-                    {
-                        "id":  "party-box",
-                        "name":  "Party Box",
-                        "kind":  "browser",
-                        "description":  "A party game for the whole room: one big screen, everyone joins from their own device.",
-                        "url":  "https://party-box-ag4e.onrender.com/host",
-                        "joinUrl":  "https://party-box-ag4e.onrender.com/",
-                        "art":  "https://raw.githubusercontent.com/pagliaria/releases/main/art/party-box.jpg"
-                    },
-                    {
-                        "id":  "plated",
-                        "name":  "Plated",
-                        "kind":  "web",
-                        "description":  "Your recipes, one card at a time.",
-                        "url":  "https://plated-opal.vercel.app/",
-                        "art":  "https://raw.githubusercontent.com/pagliaria/releases/main/art/plated.jpg"
-                    },
-                    {
-                        "id":  "europarty",
-                        "name":  "EuroParty",
-                        "kind":  "web",
-                        "description":  "The Eurovision party hub.",
-                        "url":  "https://andrewtylereuroparty.netlify.app/",
-                        "art":  "https://raw.githubusercontent.com/pagliaria/releases/main/art/europarty.jpg"
-                    }
-                ]
+  "launcher": {
+    "version": "1.7.0",
+    "url": "https://github.com/pagliaria/releases/releases/download/launcher-v1.7.0/ShadowsRealm.exe",
+    "sha256": "9445381edaa4842e6683dda06aa4bdbfd703fd6730803a267c86a1b84c794708",
+    "size": 63335292
+  },
+  "entries": [
+    {
+      "id": "dungeon-runners",
+      "name": "Dungeon Runners",
+      "kind": "game",
+      "description": "Lead a party of heroes down through an isometric 3D dungeon.",
+      "url": "https://github.com/pagliaria/releases/releases/download/dungeon-runners-v0.1.10/dungeon-runners-0.1.10.zip",
+      "version": "0.1.10",
+      "sha256": "1e51c6b3f1e085ae3675c5169c1bc5aecb45434e183ae990b0d61148c453af24",
+      "size": 346082816,
+      "exe": "DungeonRunners.exe",
+      "notes": "Dragging a melee hero now shows boot prints along the way they will walk. Shooters keep the chevrons.",
+      "art": "https://raw.githubusercontent.com/pagliaria/releases/main/art/dungeon-runners-splash.jpg"
+    },
+    {
+      "id": "dead-angle",
+      "name": "Dead Angle",
+      "kind": "game",
+      "description": "A tactical sniper duel: stay covered, peek, aim or relocate.",
+      "url": "https://github.com/pagliaria/releases/releases/download/0.3.0-build4/DeadAngle-0.3.0-build4.exe",
+      "version": "0.3.0-build4",
+      "sha256": "4d6e036f05d894c9e0247f639fed999a517a0abf4d448636cdc2d4bc5a55e583",
+      "size": 673999776,
+      "exe": "DeadAngle.exe",
+      "notes": "",
+      "art": "https://raw.githubusercontent.com/pagliaria/releases/main/art/dead-angle.jpg"
+    },
+    {
+      "id": "the-wall",
+      "name": "The Wall",
+      "kind": "game",
+      "description": "Build up your town, train an army and survive the waves.",
+      "url": "https://github.com/pagliaria/releases/releases/download/the-wall-v2026.12.24/the-wall-2026.12.24.zip",
+      "version": "2026.12.24",
+      "sha256": "86ef49ef3d433e894a1a1d6e009336d7c3e4f77a94a0d841696cf72fd001723e",
+      "size": 73055592,
+      "exe": "TheWall.exe",
+      "notes": "Second balance pass and bug fixes.",
+      "art": "https://raw.githubusercontent.com/pagliaria/releases/main/art/the-wall.jpg"
+    },
+    {
+      "id": "wicked-whiskers",
+      "name": "Wicked Whiskers: Lantern Wars",
+      "kind": "game",
+      "description": "A Halloween co-op game about carving pumpkins before the orders expire.",
+      "url": "https://github.com/pagliaria/releases/releases/download/wicked-whiskers-v2026.05.01/wicked-whiskers-2026.05.01.zip",
+      "version": "2026.05.01",
+      "sha256": "51225c78a8ac050069064268b79d50e9dcc616ed2f6a8462dc689c234983fa62",
+      "size": 61747575,
+      "exe": "WickedWhiskersLanternWars.exe",
+      "notes": "First release.",
+      "art": "https://raw.githubusercontent.com/pagliaria/releases/main/art/wicked-whiskers-2.jpg"
+    },
+    {
+      "id": "party-box",
+      "name": "Party Box",
+      "kind": "browser",
+      "description": "A party game for the whole room: one big screen, everyone joins from their own device.",
+      "url": "https://party-box-ag4e.onrender.com/host",
+      "joinUrl": "https://party-box-ag4e.onrender.com/",
+      "art": "https://raw.githubusercontent.com/pagliaria/releases/main/art/party-box.jpg",
+      "watchUrl": "https://party-box-ag4e.onrender.com/watch"
+    },
+    {
+      "id": "plated",
+      "name": "Plated",
+      "kind": "web",
+      "description": "Your recipes, one card at a time.",
+      "url": "https://plated-opal.vercel.app/",
+      "art": "https://raw.githubusercontent.com/pagliaria/releases/main/art/plated.jpg"
+    },
+    {
+      "id": "europarty",
+      "name": "EuroParty",
+      "kind": "web",
+      "description": "The Eurovision party hub.",
+      "url": "https://andrewtylereuroparty.netlify.app/",
+      "art": "https://raw.githubusercontent.com/pagliaria/releases/main/art/europarty.jpg"
+    }
+  ]
 }
