@@ -11,12 +11,12 @@
                         "name":  "Dungeon Runners",
                         "kind":  "game",
                         "description":  "Lead a party of heroes down through an isometric 3D dungeon.",
-                        "url":  "https://github.com/pagliaria/releases/releases/download/dungeon-runners-v0.1.11/dungeon-runners-0.1.11.zip",
-                        "version":  "0.1.11",
-                        "sha256":  "a82dff67fcf08986437e41fe42d851e88b1939623aaa3b00bf101a011e753ed2",
-                        "size":  346097641,
+                        "url":  "https://github.com/pagliaria/releases/releases/download/dungeon-runners-v0.1.12/dungeon-runners-0.1.12.zip",
+                        "version":  "0.1.12",
+                        "sha256":  "d0cbd080eb0b71e85567290b99e4128eaf242bfd2b790ce4e98aa17210fc5ae6",
+                        "size":  346101914,
                         "exe":  "DungeonRunners.exe",
-                        "notes":  "Travel straight past a shop you have already visited. Gear bonuses now show in the talent tree. Hovering a bag item shows an up or down arrow on each hero\u0027s tab. A marching outline shows where you can place a held hero. The map stays sharp when you zoom in. Starting a new run over a saved one now asks first.",
+                        "notes":  "Much less waiting on a black screen going into and out of rooms. Click a hero\u0027s card on the map to open their gear. Hovering gear opens a card at the mouse beside what the hero wears. Shop items show up and down arrows on every hero.",
                         "art":  "https://raw.githubusercontent.com/pagliaria/releases/main/art/dungeon-runners-splash.jpg"
                     },
                     {
