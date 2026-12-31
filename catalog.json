@@ -66,7 +66,9 @@
                         "url":  "https://party-box-ag4e.onrender.com/host",
                         "joinUrl":  "https://party-box-ag4e.onrender.com/",
                         "art":  "https://raw.githubusercontent.com/pagliaria/releases/main/art/party-box.jpg",
-                        "watchUrl":  "https://party-box-ag4e.onrender.com/watch"
+                        "watchUrl":  "https://party-box-ag4e.onrender.com/watch",
+                        "notes":  "Three new games: Sketch Relay, Reel Rivals and Who, Me? Gauntlet Run has a new factory setting and scoring changes. New music and sounds, volume controls on the big screen, and you can now play again from the final scores.",
+                        "updated":  "2026-12-30T23:57"
                     },
                     {
                         "id":  "plated",
