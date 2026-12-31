@@ -11,12 +11,12 @@
                         "name":  "Dungeon Runners",
                         "kind":  "game",
                         "description":  "Lead a party of heroes down through an isometric 3D dungeon.",
-                        "url":  "https://github.com/pagliaria/releases/releases/download/dungeon-runners-v0.1.12/dungeon-runners-0.1.12.zip",
-                        "version":  "0.1.12",
-                        "sha256":  "d0cbd080eb0b71e85567290b99e4128eaf242bfd2b790ce4e98aa17210fc5ae6",
-                        "size":  346101914,
+                        "url":  "https://github.com/pagliaria/releases/releases/download/dungeon-runners-v0.1.13/dungeon-runners-0.1.13.zip",
+                        "version":  "0.1.13",
+                        "sha256":  "5c24f8704e1155aa48e23dfa3ae4a455e317e43052fc80e82ce21a3b35e6993f",
+                        "size":  346101920,
                         "exe":  "DungeonRunners.exe",
-                        "notes":  "Much less waiting on a black screen going into and out of rooms. Click a hero\u0027s card on the map to open their gear. Hovering gear opens a card at the mouse beside what the hero wears. Shop items show up and down arrows on every hero.",
+                        "notes":  "The Mage\u0027s Meteor and Scorched Earth burn now do less damage, so later floors are harder.",
                         "art":  "https://raw.githubusercontent.com/pagliaria/releases/main/art/dungeon-runners-splash.jpg"
                     },
                     {
