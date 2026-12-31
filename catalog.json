@@ -85,6 +85,14 @@
                         "description":  "The Eurovision party hub.",
                         "url":  "https://andrewtylereuroparty.netlify.app/",
                         "art":  "https://raw.githubusercontent.com/pagliaria/releases/main/art/europarty.jpg"
+                    },
+                    {
+                        "id":  "party-machine",
+                        "name":  "Party Machine",
+                        "kind":  "web",
+                        "description":  "A party jukebox: the video plays on the big screen and guests add songs from their phones.",
+                        "url":  "https://party-machine.onrender.com/host",
+                        "art":  "https://raw.githubusercontent.com/pagliaria/releases/main/art/party-machine.png"
                     }
                 ]
 }
